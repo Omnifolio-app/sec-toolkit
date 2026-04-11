@@ -1,0 +1,7 @@
+src/
+tsconfig.json
+.github/
+.gitignore
+vitest.config.ts
+*.test.ts
+coverage/

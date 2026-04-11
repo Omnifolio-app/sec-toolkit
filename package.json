@@ -1,0 +1,62 @@
+{
+  "name": "@omnifolio/sec-toolkit",
+  "version": "1.0.0",
+  "description": "Production-grade SEC EDGAR toolkit — XBRL parser, filing text extractor, and financial analysis utilities",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "sec",
+    "edgar",
+    "xbrl",
+    "financial",
+    "filings",
+    "10-K",
+    "10-Q",
+    "8-K",
+    "20-F",
+    "6-K",
+    "parser",
+    "us-gaap",
+    "ifrs",
+    "financial-analysis",
+    "sec-filings"
+  ],
+  "author": "Omnifolio <admin@omnifolio.app>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/omnifolioapp/sec-toolkit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/omnifolioapp/sec-toolkit/issues"
+  },
+  "homepage": "https://github.com/omnifolioapp/sec-toolkit#readme",
+  "funding": {
+    "type": "custom",
+    "url": "https://omnifolio.app"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0",
+    "@types/node": "^22.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
