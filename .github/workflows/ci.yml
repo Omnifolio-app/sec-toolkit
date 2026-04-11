@@ -10,9 +10,8 @@ permissions:
   contents: read
 
 jobs:
-  build:
+  build-and-test:
     runs-on: ubuntu-latest
-
     strategy:
       matrix:
         node-version: [18, 20, 22]
@@ -26,14 +25,14 @@ jobs:
           node-version: ${{ matrix.node-version }}
           cache: 'npm'
 
-      - run: npm ci
+      - name: Install dependencies
+        run: npm ci
 
-      - name: Type Check
-        run: npm run lint
+      - name: Type check
+        run: npx tsc --noEmit
 
       - name: Build
         run: npm run build
 
       - name: Test
         run: npm test
-        continue-on-error: true  # Tests are optional until test suite is built out

@@ -1,39 +1,39 @@
-# Contributing to @omnifolio/sec-toolkit
+# Contributing
 
-Thanks for your interest in contributing! Here's how to get started.
+Thank you for your interest in contributing! This project is maintained by [OmniFolio](https://omnifolio.app).
 
-## Development Setup
+## Getting Started
+
+1. **Fork** the repository
+2. **Clone** your fork locally
+3. **Install** dependencies: `npm ci`
+4. **Create a branch** for your change: `git checkout -b feat/my-feature`
+5. **Make your changes** with tests
+6. **Run checks** before pushing:
+   ```bash
+   npx tsc --noEmit   # Type check
+   npm run build       # Build
+   npm test            # Tests
+   ```
+7. **Push** and open a Pull Request
+
+## Development
 
 ```bash
-git clone https://github.com/omnifolioapp/sec-toolkit.git
-cd sec-toolkit
-npm install
-npm run build
+npm ci              # Install dependencies
+npm run build       # Compile TypeScript
+npm test            # Run tests once
+npm run test:watch  # Run tests in watch mode
 ```
 
-## Making Changes
+## Pull Request Guidelines
 
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feat/my-feature`
-3. Make your changes
-4. Run the type checker: `npm run lint`
-5. Build: `npm run build`
-6. Commit with a descriptive message
-7. Open a Pull Request against `main`
-
-## Pull Request Process
-
-- All PRs require review from a CODEOWNER
-- CI must pass (type check + build on Node 18/20/22)
-- Keep PRs focused — one feature or fix per PR
-- Update README if adding new public API
-
-## Code Style
-
-- TypeScript strict mode
-- Use explicit types for public API
-- JSDoc comments on all exported functions and classes
-- No external dependencies beyond `fast-xml-parser`
+- **One PR per feature/fix** — keep changes focused
+- **Add tests** for new functionality
+- **TypeScript must compile cleanly** (`npx tsc --noEmit`)
+- **All tests must pass** (`npm test`)
+- **Follow existing code style** — consistent naming, comments, structure
+- **Update the README** if your change affects the public API
 
 ## Adding XBRL Tags
 
@@ -44,6 +44,16 @@ If you want to add support for new US-GAAP or IFRS tags:
 3. If needed, add a new field to the corresponding data interface in `src/types.ts`
 4. Open a PR with an example of a filing that uses the tag
 
-## Questions?
+## Reporting Issues
 
-Open an issue or reach out at [omnifolio.app](https://omnifolio.app).
+- Use the **bug report** template for bugs
+- Use the **feature request** template for ideas
+- Search existing issues before opening a new one
+
+## Code of Conduct
+
+Be respectful, constructive, and professional. We're all here to build great tools.
+
+## License
+
+By contributing, you agree that your contributions will be licensed under the [MIT License](LICENSE).
